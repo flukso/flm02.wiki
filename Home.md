@@ -453,7 +453,7 @@ You may hook up two clamps, one on the "black" and one on the "brown" phase. Con
 So, if only two phases are used, with the third one acting as neutral, then two clamps on the used phases will work, with some compromise in accuracy when a 3-phase load is active. Putting a clamp on each phase and configuring the voltage as 133V will only yield correct results with a true three-phase load.
 
 ### Optical Sensors
-There are some simple optical sensors that you may utilize to interface with, for example, a gas or water meter. As long as such sensor provides an [open-collector](https://en.wikipedia.org/wiki/Open_collector) output, you are fine interfacing it with the FLM's pulse ports. Be aware of the required power supply to these sensors.
+There are some [simple optical sensors](https://www.google.com/#q=tcrt5000) that you may utilize to interface with, for example, a gas or water meter. As long as such sensor provides an [open-collector](https://en.wikipedia.org/wiki/Open_collector) output, you are fine interfacing it with the FLM's pulse ports. Be aware of the required power supply to these sensors.
 
 ### Searching Flukso.net
 The Flukso website by itself does not provide an integrated search function. Yet you are able to use any search engine for this purpose. Restrict your query to the flusko.net website by parameter "[site:flukso.net](https://www.google.com/?q=site:flukso.net+searchterm)" and dare to ask the right question...
