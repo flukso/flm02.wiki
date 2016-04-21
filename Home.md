@@ -359,6 +359,17 @@ The Fluskometer is named a "community meter". Thus, you may compare your data wi
 ### Compatibility with
 ...certain meters; well, as long as you get pulses from your meter, you are about to succeed to interface it with the Fluksometer's pulse ports. If you are not sure if your meter supplies pulses, ask your utility, consult the meter's specification or check with a compass, if a magnet is built in (on water and gas meters) to utilize a reed switch.
 
+### Configuration/local FLM access via WiFi
+By default you cannot access the local web pages via the wireless interface. The FLM firewall will block requests on port 80 on the wifi interface. You may change this by ssh'ing into the device via ethernet and then running two commands:
+
+    prompt@localpc:~ $ ssh root@192.168.255.1 [default password: root]
+    root@flukso-xxxxxx:~$ uci set firewall.@zone[1].input=ACCEPT
+    root@flukso-xxxxxx:~$ uci commit
+
+For the firewall to recognize the changes, you may need to restart it
+
+    root@flukso-xxxxxx:~$ /etc/init.d/firewall restart
+
 ### Constants
 The Fluksometer's metering constants need to meet your pulse meter output. Set them with respect to Wh represented per pulse. This is, for example for 2000 pulses per kWh equal to 1000 Wh / 2000 pulses = 0.5 Wh/pulse; 1 kWh / 1000 pulses = 1000 Wh / 1000 pulses = 1 Wh/pulse and so forth.
 
