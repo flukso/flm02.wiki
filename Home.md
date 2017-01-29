@@ -467,7 +467,11 @@ So, if only two phases are used, with the third one acting as neutral, then two 
 There are some [simple optical sensors](https://www.google.com/#q=tcrt5000) that you may utilize to interface with, for example, a gas or water meter. As long as such sensor provides an [open-collector](https://en.wikipedia.org/wiki/Open_collector) output, you are fine interfacing it with the FLM's pulse ports. Be aware of the required power supply to these sensors.
 
 ### Searching Flukso.net
-The Flukso website by itself does not provide an integrated search function. Yet you are able to use any search engine for this purpose. Restrict your query to the flusko.net website by parameter "[site:flukso.net](https://www.google.com/?q=site:flukso.net+searchterm)" and dare to ask the right question...
+The Flukso website by itself does not provide an integrated search function. Yet you are able to use any search engine for this purpose. Restrict your query to the flusko.net website by parameter "[site:flukso.net](https://www.google.com/?q=site:flukso.net+searchterm)" and dare to ask the right question... For example, you can enter this into Google
+
+> site:flukso.net 3-phase pulse counter
+
+to find all posts relating to 3-phase pulse counters.
 
 ### Wire length
 For pulse input there should be no issue in using a (twisted pair) wire of several 10s of meters length; pulse detection is on falling edge, thus against ground potential "overriding" the FLM internal pull-up resistor. For analog/clamp input you may test yourself; the resistance of the wire should not be "significant" for this.
